@@ -8,3 +8,15 @@ __pycache__/
 
 # Virtual environment
 .venv/
+
+# VS Code
+.vscode/
+
+# Build Files
+dist/
+build/
+*.spec
+
+# Generated Files
+exports/
+database/backups/
