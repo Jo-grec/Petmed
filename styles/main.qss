@@ -8,26 +8,25 @@ QWidget {
 #welcomeLabel {
     font-family: "League Gothic";
     color: #3F51B5;
-    font-size: 64px;
+    font-size: 100px;
     font-weight: 400;
 }
 
 #subtitleLabel {
-    font-size: 14px;
+    font-size: 16px;
     color: #1A1A1A;
     font-style: italic;
 }
 
 QLineEdit {
-    min-height: 42px;
+    min-height: 48px;
     border: 1px solid #E0E0E0;
-    border-radius: 14px;
-    padding-left: 15px;
+    border-radius: 20px;
     font-size: 16px;
 }
 
 #loginButton {
-    min-height: 40px;
+    min-height: 32px;
     background-color: #3F51B5;
     color: white;
     border: none;
@@ -47,6 +46,19 @@ QLineEdit {
 }
 
 #forgotPasswordButton:hover {
+    color: #5C6BC0;
+}
+
+#signInButton {
+    background-color: transparent;
+    color: #3F51B5;
+    border: none;
+    text-decoration: underline;
+    font-weight: 400;
+    padding: 0;
+}
+
+#signInButton:hover {
     color: #5C6BC0;
 }
 
