@@ -1,5 +1,58 @@
 /* Main Window Background */
 QWidget {
     background-color: #FFFFFF;
+    font-family: "Lato";
+    color: #000000;
+}
+
+#welcomeLabel {
+    font-family: "League Gothic";
+    color: #3F51B5;
+    font-size: 64px;
+    font-weight: 400;
+}
+
+#subtitleLabel {
+    font-size: 14px;
+    color: #1A1A1A;
+    font-style: italic;
+}
+
+QLineEdit {
+    min-height: 42px;
+    border: 1px solid #E0E0E0;
+    border-radius: 14px;
+    padding-left: 15px;
+    font-size: 16px;
+}
+
+#loginButton {
+    min-height: 40px;
+    background-color: #3F51B5;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 16px;
+    font-weight: 600;
+    padding: 0px;
+}
+
+#forgotPasswordButton {
+    background-color: transparent;
+    color: #3F51B5;
+    border: none;
+    min-height: auto;
+    text-decoration: underline;
+    font-weight: 400;
+}
+
+#forgotPasswordButton:hover {
+    color: #5C6BC0;
+}
+
+/* Light input background for username/password fields */
+QLineEdit#usernameInput,
+QLineEdit#passwordInput {
+    background-color: #F4F4F8;
     color: #000000;
 }
